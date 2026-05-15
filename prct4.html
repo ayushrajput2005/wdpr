@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="para">given button will do something when clicked</p>
+    <button onclick="buttonClick()">does something</button>
+
+    <script>
+        function buttonClick() {
+            document.getElementById("para")
+            .innerHTML="given button did something when clicked";
+        }
+    </script>
+</body>
+</html>
