@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Form Validation</title>
+
+    <script>
+
+        function validateForm() {
+
+            // Get values
+
+            let name =
+            document.forms["myForm"]["name"].value;
+
+            let email =
+            document.forms["myForm"]["email"].value;
+
+            // Check empty name
+
+            if (name == "") {
+
+                alert("Name must be filled out");
+
+                return false;
+            }
+
+            // Check empty email
+
+            if (email == "") {
+
+                alert("Email must be filled out");
+
+                return false;
+            }
+
+            // Email regex pattern
+
+            let emailPattern =
+            /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+
+            // Validate email
+
+            if (!email.match(emailPattern)) {
+
+                alert("Invalid Email");
+
+                return false;
+            }
+
+            return true;
+        }
+
+    </script>
+
+</head>
+
+<body>
+
+    <h2>Registration Form</h2>
+
+    <form name="myForm"
+          action="#"
+          method="POST"
+          onsubmit="return validateForm()">
+
+        Name:
+
+        <input type="text"
+               name="name">
+
+        <br><br>
+
+        Email:
+
+        <input type="text"
+               name="email">
+
+        <br><br>
+
+        <input type="submit"
+               value="Submit">
+
+    </form>
+
+</body>
+
+</html>
